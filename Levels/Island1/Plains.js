@@ -36,7 +36,8 @@ function SpawnEnemy() {
     enemy.style.backgroundRepeat = "no-repeat"; // Evita que se repita
     enemy.style.backgroundSize = "cover";       // Hace que cubra todo el espacio
     enemy.style.backgroundPosition = "center";  // Centra la imagen (opcional, muy recomendado)
-    
+    enemy.style.backgroundSize = "contain";
+
     }
 }
 
@@ -82,6 +83,7 @@ function MoveEnemy() {
             enemy.style.backgroundRepeat = "no-repeat"; // Evita que se repita
             enemy.style.backgroundSize = "cover";       // Hace que cubra todo el espacio
             enemy.style.backgroundPosition = "center";  // Centra la imagen (opcional, muy recomendado)
+            enemy.style.backgroundSize = "contain";
 
             level[i] = 0
             levelHealth[i] = 0
@@ -94,7 +96,7 @@ setInterval(SpawnEnemy, 3000);
 
 setInterval(TakeEnemyDamage, 100);
 
-setInterval(ChangeEnemy, 15000);
+setInterval(ChangeEnemy, 9000);
 
 function ChangeEnemy() {
     
@@ -144,6 +146,8 @@ function TakeEnemyDamage() {
         localStorage.setItem("ButtonLinkHeight", "1500px");
         localStorage.setItem("ButtonLinkLevel", "Map.html");
         localStorage.setItem("ButtonLink", 1);
+
+        localStorage.setItem("LevelWin", 2);
     }
 
     localStorage.setItem("AttackDamage", "");
