@@ -146,6 +146,8 @@ function TakeEnemyDamage() {
         localStorage.setItem("ButtonLinkHeight", "1500px");
         localStorage.setItem("ButtonLinkLevel", "Map.html");
         localStorage.setItem("ButtonLink", 1);
+
+        localStorage.setItem("LevelWin", 3);
     }
 
     localStorage.setItem("AttackDamage", "");
