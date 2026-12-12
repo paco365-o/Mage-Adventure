@@ -140,7 +140,7 @@ function TakeEnemyDamage() {
         }
     }
 
-    if (EnemiesKilled === 15) {
+    if (EnemiesKilled === 9) {
         console.log("win")
         localStorage.setItem("ButtonLinkName", "Map");
         localStorage.setItem("ButtonLinkHeight", "1500px");
