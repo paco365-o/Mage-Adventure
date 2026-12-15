@@ -91,12 +91,12 @@ function MoveEnemy() {
     }
 }
 
-setInterval(MoveEnemy, 1000);
-setInterval(SpawnEnemy, 3000);
+setInterval(MoveEnemy, 100);
+setInterval(SpawnEnemy, 300);
 
 setInterval(TakeEnemyDamage, 100);
 
-setInterval(ChangeEnemy, 15000);
+setInterval(ChangeEnemy, 1500);
 
 function ChangeEnemy() {
     
@@ -147,7 +147,8 @@ function TakeEnemyDamage() {
         localStorage.setItem("ButtonLinkLevel", "Map.html");
         localStorage.setItem("ButtonLink", 1);
 
-        localStorage.setItem("LevelWin", 3);
+        localStorage.setItem("IslandVisNumberNew", 3);
+        localStorage.setItem("LevelWin", 1);
     }
 
     localStorage.setItem("AttackDamage", "");
