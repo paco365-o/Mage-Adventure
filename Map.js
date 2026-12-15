@@ -1,6 +1,6 @@
 let IslandNumber = 1
-let ButtonVisNumber = 1
 
+console.log(localStorage.getItem("IslandVisNumber"))
 let Island1 = {
   ids: ["9.9", "3.7", "12.11", "8.8", "5.8", "11.9"],
   name: ["Forest", "Dock", "Village", "Lake", "City", "Plains"],
@@ -8,17 +8,17 @@ let Island1 = {
   height: ["1250px","1250px", "1250px", "1250px", "1250px", "1250px"],
   level: ["Level.html","Level.html", "Village.html", "Level.html", "Level.html", "Level.html"],
   type: ["Fight", "Area", "Area", "Fight", "Area" ,"Fight"], 
-  VisNumber: ["2", "3", "1", "3", "3", "1"],
+  ButtonVisNumber: ["2", "4", "1", "3", "3", "1"],
+  VisNumber: "1", 
   islandname: "Plains Island",
   difficulty: "Pablo"
 };
-
-
 
 console.log(Island1.ids[1])
 console.log(Island1.name[1])
 console.log(Island1.function[1])
 
+localStorage.setItem("LevelWin", 1);
 
 function Island() {
 
@@ -108,20 +108,47 @@ botones.forEach(boton => boton.remove());
   localStorage.setItem("ButtonLinkType", Island.type[i]);
   localStorage.setItem("ButtonLink", 1);
 	});
-	
-    console.log(Island.VisNumber[i])
-    if (ButtonVisNumber < Island.VisNumber[i]) {
+
+    console.log(localStorage.getItem("IslandVisNumberNew"))
+    console.log(localStorage.getItem("IslandVisNumberOld"))
+    console.log(Island.VisNumber)
+    if (localStorage.getItem("LevelWin") != 0 && localStorage.getItem("IslandVisNumberNew") > localStorage.getItem("IslandVisNumberOld")) {
+
+        Island.VisNumber = localStorage.getItem("IslandVisNumberNew");
+
+        localStorage.setItem("IslandVisNumberOld", localStorage.getItem("IslandVisNumberNew"));
+
+        localStorage.setItem("LevelWin", 0);
+    }
+
+    else {
+        Island.VisNumber = localStorage.getItem("IslandVisNumberOld");
+
+        localStorage.setItem("LevelWin", 0);
+    }
+
+    console.log("-------------------")
+    console.log("IslandVis = " + Island.VisNumber)
+    console.log("ButtonVis = " + Island.ButtonVisNumber[i])
+    console.log("-------------------")
+    if (Island.VisNumber < Island.ButtonVisNumber[i]) {
+        console.log("IslandVis = " + Island.VisNumber)
+        console.log("ButtonVis = " + Island.ButtonVisNumber[i])
         boton.classList.add('oculto');
         console.log("oculto")
     }
 
-    else if (ButtonVisNumber >= Island.VisNumber[i]) {
+    else if (Island.VisNumber >= Island.ButtonVisNumber[i]) {
+        console.log("IslandVis = " + Island.VisNumber)
+        console.log("ButtonVis = " + Island.ButtonVisNumber[i])
         boton.classList.remove('oculto');
         console.log("visible")
     }
 
 	// 4. Insertar el botón dentro del div
 	contenedor.appendChild(boton);
+
+    console.log("*-----------------*")
 
 	}
 }
@@ -142,19 +169,6 @@ function Previous() {
     }
 
     Island()
-}
-
-setInterval(CheckButtonVisibility, 100);
-
-function CheckButtonVisibility() {
-
-    if (localStorage.getItem("LevelWin") > 0) {
-        ButtonVisNumber = localStorage.getItem("LevelWin");
-
-        localStorage.setItem("LevelWin", 0);
-
-        Island()
-    }
 }
 
 Island()
