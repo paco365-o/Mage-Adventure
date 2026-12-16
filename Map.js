@@ -109,6 +109,14 @@ botones.forEach(boton => boton.remove());
   localStorage.setItem("ButtonLink", 1);
 	});
 
+    if (localStorage.getItem("IslandVisNumberOld") == false) {
+        localStorage.setItem("IslandVisNumberOld", Island.VisNumber);
+        console.log(Island.VisNumber)
+        console.log(localStorage.getItem("IslandVisNumberOld"))
+    }
+    console.log(localStorage.getItem("IslandVisNumberOld"))
+
+
     console.log(localStorage.getItem("IslandVisNumberNew"))
     console.log(localStorage.getItem("IslandVisNumberOld"))
     console.log(Island.VisNumber)
