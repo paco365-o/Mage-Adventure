@@ -5,8 +5,8 @@ let player = {
     Health: 1000,
     maxMana: 0,
     Mana: 0,
-    Damage: 1,
-    WeaponRange: 1,
+    Damage: 50,
+    WeaponRange: 10,
     Armour: 0,
     PossDamage: 10,
 };
