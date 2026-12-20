@@ -4,7 +4,7 @@ console.log(localStorage.getItem("IslandVisNumber"))
 let Island1 = {
   ids: ["9.9", "3.7", "12.11", "8.8", "5.8", "11.9"],
   name: ["Forest", "Dock", "Village", "Lake", "City", "Plains"],
-  function: ["Levels/Island1/Forest.js", "Dock", "Village.js", "Lake", "City", "Levels/Island1/Plains.js"],
+  function: ["Levels/Island1/Forest.js", "Dock", "Village.js", "Lake", "Levels/Island1/City.js", "Levels/Island1/Plains.js"],
   height: ["1250px","1250px", "1250px", "1250px", "1250px", "1250px"],
   level: ["Level.html","Level.html", "Village.html", "Level.html", "Level.html", "Level.html"],
   type: ["Fight", "Area", "Area", "Fight", "Area" ,"Fight"], 
