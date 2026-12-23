@@ -27,8 +27,9 @@
 	<button onclick="ButtonLink('Spells.html', '100%')">Spells</button>
 	</div>
 
-	<div>
-	<p>BARRA</p>
+	<div style="display: grid; place-items: center; width: 100%; padding: 0px; background-color: green;">
+		<p style="width: 80%; margin: 5px; border: 5px solid red;">---life bar---</p>
+		<p style="width: 80%; margin: 5px; border: 5px solid white; height: 5px;">---Charging---</p>
 	</div>
 
 </div>
@@ -37,19 +38,35 @@
 <div class="topright_bar">
 	<div><button style="height: 25px;">a</button><button style="height: 25px;">a</button></div>
 	<button>Sv/Ld</button>
-	<button>Stats</button>
-	<button>Config</button>
+	<button>Achv</button>
+	<button onclick="TestChat()">Config</button>
 </div>
 	
 </div>
 
 <div style="padding: 100px; border: 5px solid red;">
-	
-	<iframe id="Iframe" src="Main.html" style="width: 100%"></iframe>
+  
+  <iframe id="Iframe" src="Main.html" style="width: 100%; display: block;"></iframe>
 
 </div>
 
+<div class="chat oculto" id="Chat">
+    
+	<div id="ChatBox">
+		Encima
+	</div>
+
+	<div class="oculto" id="ChatButtons" style="position: absolute; bottom: 20px; right: 20px">
+		<button onclick="PreviousText()"><- Previous</button>
+		<button onclick="NextText()">Next -></button>
+	</div>
+
+</div>
+
+
 <script src="Button_Links.js"></script>
+
+<script src="Chat.js"></script>
 	
 </body>
 </html>
