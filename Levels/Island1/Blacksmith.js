@@ -1,4 +1,4 @@
-console.log("Shop")
+console.log("Blacksmith")
 
 let Container = document.getElementById("container");
 Container.style.backgroundImage = "url('Levels/Island1/Blacksmith.png')";
@@ -44,26 +44,27 @@ for (let i = 0; i < Level.ids.length; i++) {
 
 }
 
-
 function BuyCopper() {
 
-  document.getElementById("1.2").textContent = "You bought a Copper Sword";
+  localStorage.setItem("ChatText", "You bought a Copper Sword");
+  localStorage.setItem("ChatDuration", "1000");
+  localStorage.setItem("ChatSize", "50px");
+  localStorage.setItem("ChatType", "Alert");
 }
 
 function BuySilver() {
 
-  document.getElementById("1.6").textContent = "You bought a Silver Sword";
+  localStorage.setItem("ChatText", "You bought a Silver Sword");
+  localStorage.setItem("ChatDuration", "1000");
+  localStorage.setItem("ChatSize", "50px");
+  localStorage.setItem("ChatType", "Alert");
 }
 
 function Talk() {
   
-  if (false) {// Checking for a bucket with a future inventory
+  localStorage.setItem("ChatText", "Hello, welcome to my forge. I recomend you buy a sword for your protection.;I form part of the Blacksmith Guild so if you ever go to [ISLAND] island, talk to the Blacksmith there. He is an old friend of mine and he might give you a discount on some of your purchases.;Goodbye!");
+  localStorage.setItem("ChatDuration", "1000");
+  localStorage.setItem("ChatSize", "30px");
+  localStorage.setItem("ChatType", "Buttons");
 
-    document.getElementById("6.1").textContent = "You got water";
-
-  }
-
-  else {
-    document.getElementById("6.1").textContent = "You don't have a bucket";
-  }
 }
