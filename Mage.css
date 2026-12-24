@@ -119,3 +119,8 @@ fieldset {
 	overflow-y: auto;
 	font-family: Verdana, sans-serif;
 }
+
+.inventory_border {
+  outline: 5px solid red;
+  outline-offset: -5px; /* Mete el borde hacia adentro para no aumentar el tamaño */
+}
