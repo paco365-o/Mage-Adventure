@@ -9,8 +9,6 @@ Player.style.backgroundPosition = "center";  // Centra la imagen (opcional, muy 
 
 let Container = document.getElementById("container");
 Container.style.backgroundImage = "url('Levels/Island1/Plains.png')";
-Container.style.backgroundSize = "cover";       // Hace que cubra todo el espacio
-Container.style.backgroundPosition = "center";
 
 let level = [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 
