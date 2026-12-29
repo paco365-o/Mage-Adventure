@@ -2,9 +2,6 @@ console.log("Shop")
 
 let Container = document.getElementById("container");
 Container.style.backgroundImage = "url('Levels/Island1/Shop.png')";
-Container.style.backgroundSize = "cover";       // Hace que cubra todo el espacio
-Container.style.backgroundPosition = "center";
-Container.style.backgroundRepeat = "no-repeat";
 
 /*let Level = {
   ids: ["1.1", "3.1", "5.1"],
