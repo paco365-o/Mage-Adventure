@@ -4,13 +4,26 @@ console.log(localStorage.getItem("IslandVisNumber"))
 let Island1 = {
   ids: ["9.9", "3.7", "12.11", "8.8", "5.8", "11.9"],
   name: ["Forest", "Dock", "Village", "Lake", "City", "Plains"],
-  function: ["Levels/Island1/Forest.js", "Dock", "Village.js", "Lake", "Levels/Island1/City.js", "Levels/Island1/Plains.js"],
+  function: ["Levels/Island1/Forest.js", "Levels/Island1/Dock.js", "Village.js", "Lake", "Levels/Island1/City.js", "Levels/Island1/Plains.js"],
   height: ["1250px","1250px", "1250px", "1250px", "1250px", "1250px"],
   level: ["Level.html","Level.html", "Village.html", "Level.html", "Level.html", "Level.html"],
   type: ["Fight", "Area", "Area", "Fight", "Area" ,"Fight"], 
   ButtonVisNumber: ["2", "4", "1", "3", "3", "1"],
   VisNumber: "1", 
   islandname: "Plains Island",
+  difficulty: "Pablo"
+};
+
+let Island2 = {
+  ids: ["9.9", "4.9", "7.4"],
+  name: ["Oasis", "Ruins", "Piramid"],
+  function: ["Levels/Island2/Oasis.js", "Levels/Island2/Ruins.js", "Levels/Island2/Piramid.js"],
+  height: ["1250px","1250px", "1250px", "1250px", "1250px", "1250px"],
+  level: ["Level.html","Level.html", "Level.html"],
+  type: ["Area", "Fight", "Area"], 
+  ButtonVisNumber: ["1", "3", "2"],
+  VisNumber: "1", 
+  islandname: "Desert Island",
   difficulty: "Pablo"
 };
 
@@ -33,12 +46,12 @@ botones.forEach(boton => boton.remove());
 
     if (IslandNumber === 1) {
         Island = Island1
-        contenedor.style.backgroundImage = "url('Textures/Plains.png')";
+        contenedor.style.backgroundImage = "url('Levels/Island1/PlainsIsland.png')";
     }
 
     if (IslandNumber === 2) {
         Island = Island2
-        contenedor.style.backgroundImage = "url('Textures/Desert.png')";
+        contenedor.style.backgroundImage = "url('Levels/Island2/DesertIsland.png')";
     }
 
     if (IslandNumber === 3) {
