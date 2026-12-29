@@ -2,13 +2,11 @@ console.log("City")
 
 let Container = document.getElementById("container");
 Container.style.backgroundImage = "url('Levels/Island1/City.png')";
-Container.style.backgroundSize = "cover";       // Hace que cubra todo el espacio
-Container.style.backgroundPosition = "center";
 
 let Level = {
   ids: ["4.3", "3.7", "8.12", "13.3", "4.12", "13.12", "12.7"],
   name: ["Shop", "Church", "Blacksmith", "House", "House", "House", "Well"],
-  function: ["Levels/Island1/Shop.js", "Church", "Levels/Island1/Blacksmith.js", "House2", "House1", "House3", "Levels/Island1/Well.js"],
+  function: ["Levels/Island1/Shop.js", "Church", "Levels/Island1/Blacksmith.js", "House2", "Levels/Island1/OldMan.js", "House3", "Levels/Island1/Well.js"],
   height: ["1250px","1250px", "1250px", "1250px", "1250px", "1250px", "1250px"],
   level: ["Level.html","Level.html", "Level.html", "Level.html", "Level.html", "Level.html", "Level.html"],
   type: ["Area", "Area", "Area", "Area", "Area" ,"Area", "Area"], 
