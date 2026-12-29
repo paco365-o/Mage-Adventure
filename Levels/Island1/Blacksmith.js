@@ -2,9 +2,6 @@ console.log("Blacksmith")
 
 let Container = document.getElementById("container");
 Container.style.backgroundImage = "url('Levels/Island1/Blacksmith.png')";
-Container.style.backgroundSize = "cover";       // Hace que cubra todo el espacio
-Container.style.backgroundPosition = "center";
-Container.style.backgroundRepeat = "no-repeat";
 
 let Level = {
   ids: ["1.1", "1.5", "6.13"],
